@@ -1,0 +1,29 @@
+{
+  "PORT": 8080,
+  "VERIFY_SIGNATURE": false,
+  "HMAC_HEADER": "X-MH-Signature",
+  "HMAC_SECRET_FALLBACK": "2GQuk-iBUS1nNgjwrA6keMP9pR4HPHoeaw7anAECsVU=",
+  "HMAC_ALGO": "sha256",
+
+  "MH_API_BASE": "https://web.moneyhash.io",
+  "MH_CREATE_INTENT_PATH": "/api/v1.4/external/payments/intent/",
+  "MH_REFUND_PATH": "/api/v1.4/payments/transactions/{trx_uuid}/refund/",
+
+  "MH_AUTH_MODE": "account_key",
+  "MH_ACCOUNT_KEY": "Fg6gzX4r.FElC5ENesQRlKl2Y685Q2CKT6XTvFutM",
+  "MH_ORG_SECRET": "",
+  "MH_ACCOUNT_ID": "",
+
+  "MH_FLOW_ID": "4ZDKjgm",
+  "MH_PARTNER_CODE": "LA08",
+  "MH_CURRENCY": "SAR",
+  "MH_LIVE": true,
+"MH_WEBHOOK_URL": "https://beatrice-foliiferous-subcorymbosely.ngrok-free.dev/webhook",
+"MH_SUCCESS_URL": "https://beatrice-foliiferous-subcorymbosely.ngrok-free.dev/success.html",
+"MH_FAILED_URL":  "https://beatrice-foliiferous-subcorymbosely.ngrok-free.dev/failed.html",
+"MH_CLOSED_URL":  "https://beatrice-foliiferous-subcorymbosely.ngrok-free.dev/closed.html",
+
+"MH_TRX_ID_FOR_REFUND": ""
+}
+
+

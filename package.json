@@ -1,0 +1,29 @@
+{
+  "name": "la08-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "doctor": "node doctor.js",
+    "visa": "node payments.js visa",
+    "mada": "node payments.js mada",
+    "mc": "node payments.js mc",
+    "risk": "node payments.js risk",
+    "cap": "node payments.js cap",
+    "refund": "node payments.js refund",
+    "closed": "node payments.js closed",
+    "etl": "node etl/insert_from_webhooks.js",
+    "task2": "node etl/make_task2_mapping.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

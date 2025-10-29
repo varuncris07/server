@@ -1,0 +1,9 @@
+{
+  "event": {
+    "id": "test_evt_1",
+    "type": "transaction.purchase.successful",
+    "data": {
+      "transaction_uuid": "test_trx_1"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" class="closed-page">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LA08 Closed</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Payment Closed</h1>
+      <p>This intent has closed after exhausting retries. Capture the URL for the workbook.</p>
+      <p id="url"></p>
+      <a href="/">Back to launcher</a>
+    </main>
+    <script>
+      document.getElementById('url').textContent = 'URL: ' + window.location.href;
+    </script>
+  </body>
+  </html>
+
+
+

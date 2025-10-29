@@ -1,0 +1,72 @@
+{
+  "type": "intent.closed",
+  "intent_type": "PAYMENT",
+  "data": {
+    "intent_id": "gak7bJy",
+    "intent": {
+      "id": "gak7bJy",
+      "status": "CLOSED",
+      "amount": {
+        "value": "1.00",
+        "currency": "SAR",
+        "formatted": 1,
+        "display_value": "1.00 SAR"
+      },
+      "amount_currency": "SAR",
+      "type": "Payin",
+      "account": "gED3nOL",
+      "custom_fields": null,
+      "billing_data": {
+        "first_name": "Test",
+        "last_name": "QA136",
+        "email": "qa136@example.org",
+        "phone_number": null
+      },
+      "active_transaction": null,
+      "transactions_count": 0,
+      "transactions_history": [],
+      "method": {
+        "display_name": "Telr - Card",
+        "id": "ZAGxY3L"
+      },
+      "flow": "4ZDKjgm",
+      "flow_data": {
+        "id": "4ZDKjgm",
+        "version": 5,
+        "sequence": {
+          "id": 31555,
+          "alias": "Ql6aqVW-non_KSA_Non_UAE_IP_not_permitted",
+          "alias_name": "non_KSA_Non_UAE_IP_not_permitted",
+          "last_action": {
+            "id": 81798,
+            "alias": "icW3bCi-non_KSA_Non_UAE_IP_not_permitted",
+            "alias_name": "non_KSA_Non_UAE_IP_not_permitted"
+          }
+        }
+      },
+      "is_live": true,
+      "created": "2025-10-29T19:40:28.170704Z",
+      "merchant_reference": "LA08_visa_success_20251029194027",
+      "ip": {
+        "ip_address": "122.182.194.72",
+        "country": {
+          "iso_code": "IN",
+          "name": "India"
+        }
+      },
+      "payment_status": {
+        "status": "ABORTED",
+        "balances": {
+          "total_authorized": "0.00",
+          "total_voided": "0.00",
+          "available_to_void": "0.00",
+          "total_captured": "0.00",
+          "available_to_capture": "0.00",
+          "total_refunded": "0.00",
+          "available_to_refund": "0.00"
+        }
+      }
+    }
+  },
+  "api_version": "1.4"
+}
