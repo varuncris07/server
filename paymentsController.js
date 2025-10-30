@@ -47,7 +47,23 @@ async function createIntentController(req, res, next) {
     };
     
     const opts = {};
-    if (tag === 'risk_blocked') opts.forwardedFor = '23.49.58.1';
+    // Allow overriding the client IP for testing to bypass geo/risk guards
+    // Priority: body.forwarded_for > header x-test-forwarded-for > CONFIG.MH_TEST_FORWARDED_FOR > legacy tag rule
+    const testForwardedFor = (
+      (req.body && req.body.forwarded_for) ||
+      req.get?.('x-test-forwarded-for') ||
+      global.CONFIG.MH_TEST_FORWARDED_FOR ||
+      ''
+    )
+      .toString()
+      .trim();
+
+    if (testForwardedFor) {
+      opts.forwardedFor = testForwardedFor;
+    } else if (tag === 'risk_blocked') {
+      // legacy scenario to simulate risk
+      opts.forwardedFor = '23.49.58.1';
+    }
     
     const resp = await createIntent(payload, opts);
 
@@ -57,7 +73,7 @@ async function createIntentController(req, res, next) {
     return res.status(201).json({
       merchant_reference: payload.merchant_reference,
       intent_id: intentId,
-      embed_url: "https://embed.moneyhash.io/embed/payment/" + intentId,
+      embed_url: embedUrl || (intentId ? `https://embed.moneyhash.io/embed/payment/${intentId}` : undefined),
     });
   } catch (err) {
     return next(err);
